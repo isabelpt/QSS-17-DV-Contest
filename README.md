@@ -1,1 +1,5 @@
 # QSS-17-DV-Contest
+Topic: Spatial Analysis of California Water Quality <br>
+Caption: In 2023, PFOS and PFOA, known as “forever chemicals”, exceeded the EPA’s Maximum Contaminant Levels in the drinking water of most California counties. The public water services with water quality violations in 2024 are also shown. <br>
+Description: This figure demonstrates water quality violations and unsafe PFOS/PFOA contaminant levels in California public drinking water. In 2023, the EPA set the Maximum Contaminant Levels for PFOS and PFOA, two highly toxic “forever chemicals” at 4 PPT, with ideal levels at 0 PPT. Currently, much of the drinking water in the US far exceeds 4 PPT, including in California. These chemicals are some of the most concerning contaminants, with many potential health effects. The EPA issues violations to public water services with water quality violations. The number of violations per zip code in California is shown. <br>
+Recognition: Awarded 1st place in Dartmouth's QSS 17 Data Visualization course
